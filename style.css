@@ -27,3 +27,8 @@ code{background:var(--soft);padding:1px 6px;border-radius:6px;font-size:.9em}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;padding:22px 0 40px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:6px 22px}
 @media (max-width:560px){nav{margin-left:0}h1{font-size:1.6rem}}
+.shot{margin:22px 0}
+.shot img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line);box-shadow:0 6px 24px rgba(0,0,0,.12)}
+.shot figcaption{color:var(--muted);font-size:.9rem;margin-top:8px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin:22px 0}
+.shots .shot{margin:0}
